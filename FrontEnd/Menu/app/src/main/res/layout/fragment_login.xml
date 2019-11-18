@@ -5,6 +5,18 @@
     android:layout_height="match_parent"
     android:background="@android:color/white">
 
+    <TextView
+        android:id="@+id/tvTitle3"
+        android:layout_width="176dp"
+        android:layout_height="40dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="53dp"
+        android:text="Login Screen"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        tools:text="Login Screen" />
+
     <Button
         android:id="@+id/btnLogin"
         android:layout_width="100dp"
