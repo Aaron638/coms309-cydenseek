@@ -14,8 +14,7 @@
         android:layout_marginTop="53dp"
         android:text="Logout Screen"
         android:textAlignment="center"
-        android:textSize="18sp"
-        tools:text="Account Creation" />
+        android:textSize="18sp" />
 
     <Button
         android:id="@+id/btnLogout"
